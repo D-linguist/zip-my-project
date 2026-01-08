@@ -1,0 +1,7 @@
+*
+
+!.gitignore
+!.zipignore.example
+!zip_it.sh
+!README.md
+!LICENSE.md
